@@ -14,7 +14,7 @@ Cliente	Usuário da máquina de vender bilhetes.
 
 1.2	Diagrama dos Casos de Uso
 
- 
+![](https://github.com/Mathmack/Source-Code-Inspection/blob/master/1.png) 
 
 
 1.3	Especificação dos Casos de Uso
@@ -98,7 +98,7 @@ Ações do Ator	Ações do Sistema
 
 1.4.1	Tela principal
 
- 
+![](https://github.com/Mathmack/Source-Code-Inspection/blob/master/2.PNG) 
 
 
 2	Projeto Orientado a Objetos

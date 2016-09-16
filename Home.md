@@ -105,23 +105,22 @@ Ações do Ator	Ações do Sistema
 
 2.1	Diagrama de Classes Principal
 
- 
-
+ ![](https://github.com/Mathmack/Source-Code-Inspection/blob/master/3.png) 
 
 2.2	Diagrama de Classes de interação
-
+![](https://github.com/Mathmack/Source-Code-Inspection/blob/master/4.png) 
  
 2.3	Diagrama de Seqüência – Inserir dinheiro
 
- 
+ ![](https://github.com/Mathmack/Source-Code-Inspection/blob/master/5.png) 
 
 2.4	Diagrama de Seqüência – Solicitar bilhete
 
- 
+ ![](https://github.com/Mathmack/Source-Code-Inspection/blob/master/6.png) 
 
 2.5	Diagrama de Seqüência – Solicitar troco
 
- 
+ ![](https://github.com/Mathmack/Source-Code-Inspection/blob/master/7.png) 
 
 É importante salientar que estes diagramas representam apenas o fluxo principal dos casos de uso.
 
